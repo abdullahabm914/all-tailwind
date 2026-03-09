@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSL Final Ticket Booking</title>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-black text-white flex justify-center items-center h-screen">
+
+<!-- Card -->
+<div class="bg-zinc-900 p-8 rounded-xl w-[400px] shadow-2xl">
+
+<h2 class="text-2xl font-bold text-center mb-2">
+PSL Final – Lahore
+</h2>
+
+<h4 class="text-center mb-6 text-gray-300">
+Lahore Qalandars vs Karachi Kings
+</h4>
+
+<!-- Form -->
+<div class="space-y-4">
+
+<div>
+<label class="block mb-1">Full Name</label>
+<input type="text" placeholder="Enter your name"
+class="w-full p-2 rounded text-black">
+</div>
+
+<div>
+<label class="block mb-1">CNIC Number</label>
+<input type="text" placeholder="XXXXX-XXXXXXX-X"
+class="w-full p-2 rounded text-black">
+</div>
+
+<div>
+<label class="block mb-1">Select Enclosure</label>
+<select class="w-full p-2 rounded text-black">
+<option>Imran Khan Enclosure</option>
+<option>Fazal Mahmood Enclosure</option>
+<option>Wasim Akram Enclosure</option>
+</select>
+</div>
+
+</div>
+
+<!-- Button -->
+<a href="#confirmModal"
+class="block mt-6 text-center bg-black text-yellow-400 border border-yellow-400 font-bold py-2 rounded hover:bg-yellow-400 hover:text-black transition">
+Book Ticket
+</a>
+
+</div>
+
+
+<!-- Modal -->
+<div id="confirmModal"
+class="fixed inset-0 bg-black/70 hidden target:flex justify-center items-center">
+
+<div class="bg-zinc-800 p-6 rounded-lg w-[350px] text-center">
+
+<h3 class="text-xl font-bold mb-2">Confirm Booking</h3>
+
+<p class="mb-2">Confirm your seat?</p>
+
+<p class="text-yellow-400 font-bold mb-4">
+Tickets are non-refundable!
+</p>
+
+<a href="#"
+class="inline-block bg-yellow-400 text-black px-4 py-2 rounded">
+Close
+</a>
+
+</div>
+
+</div>
+
+<style>
+/* Tailwind can't handle :target directly without config,
+so we add small CSS */
+#confirmModal:target{
+display:flex;
+}
+</style>
+
+</body>
+</html>
